@@ -51,7 +51,7 @@ dependencies {
     testImplementation 'org.testcontainers:testcontainers-junit-jupiter'
     testImplementation 'org.testcontainers:testcontainers-mysql'
     testImplementation 'org.testcontainers:testcontainers-selenium'
-    testImplementation 'io.rest-assured:rest-assured:6.3.0'
+    testImplementation 'io.rest-assured:rest-assured:7.0.0'
     testImplementation "org.seleniumhq.selenium:selenium-remote-driver"
     testImplementation "org.seleniumhq.selenium:selenium-chrome-driver"
 }
